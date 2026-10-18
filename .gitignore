@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 质检脚本输出(本地产物, 不入库)
+*_质检报告.txt
+*_质检报告.md
+
+# 系统
+Thumbs.db
+.DS_Store
