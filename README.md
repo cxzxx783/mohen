@@ -1,10 +1,12 @@
 # 🖋️ 墨痕 · 人味写作（Mó Hén）— write like a human
 
-[![License: CC BY-NC-SA 4.0 + No-Claude](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0%20%2B%20No--Claude-red.svg)](LICENSE)
+[![License: CC BY-NC-SA 4.0 + No-Claude](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0%20%2B%20No--Claude-red.svg?style=flat)](LICENSE)
 
 > **仓库名与技能包名均为 `mohen`（墨痕 · 人味写作）**。安装时把 `mohen/` 目录放进 Agent 的 Skills 目录即可。
 
 一套「主流程 + 工具库」双层结构的**中文自媒体写作 Skill（v5.5）**：小红书 / 头条 / 百家号 / 公众号，**写前先调研**，套公式成稿，自动过「去AI味硬门槛 + AI味检测 + 质量自评」，让 AI 写的东西留下**人的墨迹**。
+
+[特点](#特点) · [使用方法](#使用方法) · [版本](#版本) · [许可证](#许可证) · [灵感与参考](#灵感与参考)
 
 > 本 Skill 产出为 **AI 辅助创作**。在各平台发布时请按平台规则勾选「内容含 AI 合成内容」声明（如小红书：发布设置 → 内容类型声明）。
 
@@ -61,7 +63,7 @@
 - v4.2：库模块扩至 7 个、触发词扩展（标题评分 / 标题优化 / 改文案）、改稿「核心问题 2 轮即停」纪律。
 - v2.4：头条创作权益 / 首发翻倍 / 垂直权重 / 爆文硬数据门槛；公众号流量主 + 互选广告；小红书 2026 合规红线 / 起号公式。
 
-## 协议
+## 许可证
 
 本仓库采用**基于 CC BY-NC-SA 4.0 附加 No-Claude 限制的自定义协议**（**非**未经修改的原版 CC 协议，亦非 OSI 开源协议）：
 
