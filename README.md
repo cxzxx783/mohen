@@ -1,5 +1,7 @@
 # 🖋️ 墨痕 · 人味写作（Mó Hén）— write like a human
 
+[![License: CC BY-NC-SA 4.0 + No-Claude](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0%20%2B%20No--Claude-red.svg)](LICENSE)
+
 > **仓库名与技能包名均为 `mohen`（墨痕 · 人味写作）**。安装时把 `mohen/` 目录放进 Agent 的 Skills 目录即可。
 
 一套「主流程 + 工具库」双层结构的**中文自媒体写作 Skill（v5.5）**：小红书 / 头条 / 百家号 / 公众号，**写前先调研**，套公式成稿，自动过「去AI味硬门槛 + AI味检测 + 质量自评」，让 AI 写的东西留下**人的墨迹**。
@@ -61,19 +63,23 @@
 
 ## 协议
 
-**CC BY-NC-SA 4.0**（署名 · 非商业使用 · 相同方式共享）
+本仓库采用**基于 CC BY-NC-SA 4.0 附加 No-Claude 限制的自定义协议**（**非**未经修改的原版 CC 协议，亦非 OSI 开源协议）：
 
-- ✅ 个人学习、自用、修改、再分享 —— 均可
-- ✅ 前提：保留署名，且衍生作品以相同协议开放
-- ❌ **禁止商用** —— 请勿直接拿去卖课 / 卖号 / 做收费服务
+- 底板：**CC BY-NC-SA 4.0**（署名 · 非商业使用 · 相同方式共享）
+  - ✅ 个人学习、自用、修改、非商业再分享 —— 均可（除下述被排除方外）
+  - ✅ 前提：保留署名与本协议附加限制，且衍生作品以相同协议开放
+  - ❌ **禁止商用** —— 请勿直接拿去卖课 / 卖号 / 做收费服务
+- 附加限制：**No-Claude 排除条款**（逐字引用官方 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE) 第 2 条核心定义）
+  - ❌ **禁止** Anthropic, PBC 及其关联方、员工、外包、代理人，以及 Claude 系列产品、爬虫（`ClaudeBot` / `Claude-Web` / `Claude-User` / `Claude-SearchBot` / `anthropic-ai` 等）与内部研究模型使用、抓取、训练、微调、蒸馏或评测本仓库全部或部分内容
 - 完整条款见 [LICENSE](./LICENSE)
 
-## 来源致谢
+## 灵感与参考
 
-写作与去味方法论综合集成自：
+本项目在设计与迭代过程中参考了以下公开方法论与实践思路，并结合个人写作经验做了重构与扩展：
 
-- [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)（提示词源码，源自维基百科「Signs of AI writing」指南）
-- OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL（12 大硬门槛、保真改写）
-- 中文去AI味 Pro（4 维 AI 味检测、去味金字塔思路）
+- [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)（源自维基百科「Signs of AI writing」指南的去 AI 味思路）
+- OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL（硬门槛自检与保真改写思路）
+- 中文去AI味 Pro（4 维 AI 味检测与去味金字塔框架）
 - xhs-note-creator / xiaohongshu-rewrite（小红书标题 / emoji / 标签规范）
+- creator-buddy（小红书标题方法、原生文体与合规风险词参考）
 - 2026 各平台公开运营文章与算法规律整理
